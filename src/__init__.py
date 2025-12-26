@@ -1,0 +1,3 @@
+"""
+Formbricks Seeder - CLI package
+"""
